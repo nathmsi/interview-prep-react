@@ -1,25 +1,25 @@
 # Interview Prep — React + TypeScript (strict)
 
-React 19 + strict TypeScript exercises for technical interviews.
+React 19 + strict TypeScript exercises for technical interview preparation.
 
 ## Structure
 
 ```
-lessons/XX-name.md      ← read this first
-src/exercises/XX-name/
-  exercise.tsx          ← your component / hook here
-  exercise.test.tsx     ← Testing Library tests
-solutions/              ← reference answers (after you try)
+lessons/{easy|medium|hard}/XX-name.md   ← read first (concepts explained step by step)
+src/exercises/{easy|medium|hard}/XX-name/
+  exercise.tsx                          ← your code
+  exercise.test.tsx                     ← Testing Library tests
+solutions/{easy|medium|hard}/           ← reference answers (after you try)
 ```
 
-See [lessons/README.md](./lessons/README.md) for the full index.
+Full index: [lessons/README.md](./lessons/README.md).
 
 ## Commands
 
 ```bash
 npm install
 npm test
-npm test -- src/exercises/01-props-typing
+npm test -- src/exercises/easy/01-props-typing
 npm run test:watch
 npm run typecheck
 npm run dev   # optional visual playground
@@ -27,24 +27,25 @@ npm run dev   # optional visual playground
 
 ## How to work
 
-1. Read the lesson in `lessons/` (start with `01-props-typing.md`).
-2. Open the matching exercise folder.
-3. Implement in `exercise.tsx` until tests pass.
-4. Ask me for a review: "review React exercise 04" or paste your code.
+1. Start with **easy**, then **medium**, then **hard**.
+2. Read the lesson in `lessons/<level>/`.
+3. Open the matching folder in `src/exercises/<level>/`.
+4. Implement in `exercise.tsx` without looking at `solutions/`.
+5. Run tests until they pass.
 
 ## Curriculum (10 exercises)
 
-| # | Topic |
-|---|--------|
-| 01 | Strict props & polymorphism |
-| 02 | Typed controlled form |
-| 03 | `useReducer` + discriminated actions |
-| 04 | Custom hook `useDebouncedValue` |
-| 05 | Typed context + provider |
-| 06 | Compound components |
-| 07 | Optimized list (`memo`, stable keys) |
-| 08 | Async fetch + loading/error states |
-| 09 | Error boundary |
-| 10 | Generic `useLocalStorage` hook |
+| Level | # | Topic |
+|-------|---|--------|
+| **Easy** | 01 | Strict props & polymorphic `as` |
+| **Easy** | 02 | Typed controlled form |
+| **Medium** | 01 | `useReducer` + discriminated actions |
+| **Medium** | 02 | Custom hook `useDebouncedValue` |
+| **Medium** | 03 | Typed context + provider |
+| **Medium** | 04 | Optimized list (`memo`, `useCallback`) |
+| **Hard** | 01 | Compound components |
+| **Hard** | 02 | Async fetch + loading/error states |
+| **Hard** | 03 | Error boundary |
+| **Hard** | 04 | Generic `useLocalStorage` hook |
 
 Good luck.
